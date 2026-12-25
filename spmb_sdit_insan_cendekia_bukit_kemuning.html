@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informasi dan pendaftaran SPMB SDIT Insan Cendekia Bukit Kemuning Tahun Pelajaran 2027/2028.">
+  <meta name="theme-color" content="#075f4a">
+  <title>SPMB 2027/2028 | SDIT Insan Cendekia Bukit Kemuning</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
+  
+  <style>
+    :root {
+      --green: #075f4a;
+      --green2: #0c9370;
+      --mint: #e9f7f1;
+      --ink: #17352e;
+      --muted: #61766f;
+      --line: #dceae3;
+      --red: #d44443;
+      --bg: #f7faf8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    button, input, select, textarea { font-family: "Plus Jakarta Sans", sans-serif; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid #e99d49;
+      outline-offset: 3px;
+    }
+    img { max-width: 100%; }
+    .wrap { width: min(1160px, calc(100% - 36px)); margin: auto; }
+    
+    /* Topbar & Header */
+    .topbar {
+      background: #064e3e;
+      color: #d9f7e7;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 14px;
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 5px 25px #17352e0b;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      min-height: 82px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand img { width: 58px; height: 58px; object-fit: contain; border-radius: 10px; }
+    .brand strong { display: block; font-size: 14px; line-height: 1.25; }
+    .brand small {
+      display: block;
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .nav a:hover { color: var(--green2); }
+    .menu-button {
+      display: none;
+      border: 0;
+      background: var(--mint);
+      color: var(--green);
+      padding: 10px;
+      border-radius: 10px;
+    }
+    
+    /* Buttons */
+    .btn {
+      border: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 19px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 800;
+      transition: .2s;
+    }
+    .btn:hover:not(:disabled) { transform: translateY(-2px); }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn svg { width: 17px; height: 17px; }
+    .btn-primary { background: var(--green); color: #fff; }
+    .btn-light { background: #fff; color: var(--green); }
+    .btn-outline { border: 1px solid #b9d8ca; background: transparent; color: var(--green); }
+    
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at 85% 30%, #178d7190, transparent 31%), linear-gradient(120deg, #064b3c, #087357);
+      color: #fff;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 40px;
+      padding: 80px 0;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: #ffffff24;
+      border: 1px solid #ffffff50;
+      padding: 7px 12px;
+      border-radius: 100px;
+      color: #e8fff3;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(34px, 5vw, 62px);
+      line-height: 1.12;
+      letter-spacing: -.05em;
+      margin: 20px 0;
+    }
+    .hero h1 span { color: #a6f4cd; }
+    .hero p { font-size: 15px; color: #d4eee4; max-width: 570px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 28px; }
+    .hero-art {
+      background: #ffffff14;
+      border: 1px solid #ffffff2e;
+      border-radius: 28px;
+      padding: 30px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 25px 70px #002e2760;
+    }
+    .hero-art img {
+      width: 245px;
+      height: 245px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 23px;
+      padding: 12px;
+      box-shadow: 0 15px 35px #002e273b;
+    }
+    .hero-art .caption { font-weight: 800; font-size: 17px; margin: 18px 0 2px; }
+    .hero-art small { color: #d9eee6; }
+    
+    /* Sections & Cards */
+    .section { padding: 74px 0; scroll-margin-top: 95px; }
+    .section.alt { background: #fff; }
+    .section-head { max-width: 680px; margin-bottom: 27px; }
+    .kicker {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .15em;
+      color: var(--green2);
+      font-weight: 800;
+    }
+    .section h2 {
+      font-size: clamp(25px, 3vw, 36px);
+      letter-spacing: -.04em;
+      line-height: 1.2;
+      margin: 8px 0 12px;
+    }
+    .section-head p, .muted { color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      padding: 24px;
+      box-shadow: 0 8px 25px #113c2d08;
+    }
+    .alt .card { background: var(--bg); }
+    .iconbox {
+      width: 43px;
+      height: 43px;
+      border-radius: 12px;
+      background: var(--mint);
+      color: var(--green2);
+      display: grid;
+      place-items: center;
+    }
+    .iconbox svg { width: 21px; }
+    .card h3 { font-size: 16px; margin: 17px 0 7px; }
+    .card p, .card li { font-size: 13px; color: var(--muted); }
+    .card ul { padding-left: 18px; }
+    
+    /* Notices */
+    .notice {
+      background: #eaf8f0;
+      border: 1px solid #b9dfca;
+      border-radius: 15px;
+      padding: 18px 20px;
+      color: #19563d;
+      font-size: 13px;
+    }
+    .notice.warning { background: #fff9e9; border-color: #f1ddb0; color: #785920; }
+    .notice.error { background: #fff1f0; border-color: #f4c8c4; color: #9a3430; }
+    .notice a { text-decoration: underline; }
+    
+    /* Stats */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: -30px;
+      position: relative;
+    }
+    .stat {
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 14px 30px #082a1912;
+    }
+    .stat strong { font-size: 23px; display: block; color: var(--green); }
+    .stat span { font-size: 12px; color: var(--muted); }
+    
+    /* Steps */
+    .steps { counter-reset: steps; }
+    .step { position: relative; padding-left: 58px; }
+    .step:before {
+      counter-increment: steps;
+      content: counter(steps, decimal-leading-zero);
+      position: absolute;
+      left: 0;
+      top: 1px;
+      background: var(--green);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+    }
+    
+    /* Forms */
+    .form-shell {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 18px 45px #123e2a0c;
+    }
+    .fields { display: grid; grid-template-columns: repeat(2, 1fr); gap: 17px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { display: block; font-size: 12px; font-weight: 800; margin-bottom: 7px; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      border: 1px solid #cdded5;
+      border-radius: 10px;
+      background: #fff;
+      padding: 12px 13px;
+      font-size: 13px;
+      color: var(--ink);
+      min-height: 44px;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--green2); }
+    .form-actions { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; }
+    .feedback { font-size: 13px; font-weight: 700; }
+    .feedback:empty { display: none; }
+    
+    /* Preview Box */
+    .preview-intro { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+    .preview-intro > svg { width: 24px; height: 24px; flex: none; color: #a67418; margin-top: 2px; }
+    .preview-intro strong { display: block; font-size: 16px; color: #614512; }
+    .preview-intro p { margin: 4px 0 0; }
+    .preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .preview-card {
+      background: #fffdf6;
+      border: 1px solid #eedba9;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: none;
+    }
+    .preview-card h3 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 10px;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #614512;
+    }
+    .preview-card h3 svg { width: 17px; height: 17px; flex: none; color: #a67418; }
+    .preview-card ul { margin: 0; padding-left: 19px; }
+    .preview-card li { font-size: 12px; line-height: 1.7; color: #785920; }
+    .preview-footnote { margin: 15px 0 0; font-size: 12px; }
+    
+    /* FAQ */
+    .faq details {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      margin: 10px 0;
+      padding: 15px 19px;
+    }
+    .faq summary { font-weight: 800; cursor: pointer; }
+    .faq p { font-size: 13px; color: var(--muted); }
+    
+    /* Contacts */
+    #kontak .contact-list { display: grid; gap: 12px; margin-top: 17px; }
+    #kontak .contact-person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: #f5fbf7;
+      border: 1px solid #d6eee0;
+      border-radius: 13px;
+      padding: 14px;
+    }
+    #kontak .wa-icon {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #dcf8e6;
+      color: #159a57;
+    }
+    #kontak .wa-icon svg { width: 25px; height: 25px; }
+    #kontak .contact-info { flex: 1; min-width: 160px; }
+    #kontak .contact-info h4 { font-size: 13px; line-height: 1.4; margin: 0 0 3px; color: var(--ink); }
+    #kontak .contact-info span { font-size: 12px; color: var(--muted); }
+    #kontak .contact-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 10px;
+      background: #168f57;
+      border-radius: 9px;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    #kontak .contact-action:hover { background: #0b7545; }
+    #kontak .contact-action svg { width: 14px; height: 14px; }
+    
+    /* Footer */
+    .footer { background: #063f35; color: #d8eee3; padding: 48px 0 22px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px; }
+    .footer p, .footer a { font-size: 13px; color: #d8eee3; }
+    .footer-bottom {
+      border-top: 1px solid #ffffff26;
+      margin-top: 30px;
+      padding-top: 17px;
+      font-size: 11px;
+      color: #a8cbb9;
+    }
+    .link-list a { display: block; margin: 8px 0; }
+    
+    /* Toolbar */
+    .toolbar { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; margin: 20px 0; }
+    .toolbar .field { min-width: 180px; }
+    .status-line { min-height: 24px; font-size: 13px; font-weight: 700; color: var(--muted); }
+    
+    /* Responsive */
+    @media (max-width: 1050px) {
+      .nav { gap: 11px; }
+      .nav a { font-size: 11px; }
+    }
+    @media (max-width: 820px) {
+      .menu-button { display: grid; place-items: center; }
+      .nav {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 15px 20px 22px;
+        box-shadow: 0 15px 20px #1234;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+      .nav.open { display: flex; }
+      .nav a { padding: 10px; font-size: 13px; }
+      .hero-grid { grid-template-columns: 1fr; padding: 57px 0; }
+      .hero-art { max-width: 430px; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .brand strong { font-size: 11px; }
+      .brand img { width: 48px; height: 48px; }
+      .header-inner { min-height: 70px; }
+      .nav { top: 70px; }
+      .hero-grid { gap: 26px; }
+      .hero-art img { width: 165px; height: 165px; }
+      .stat-grid, .grid-3, .grid-2, .fields, .footer-grid, .preview-grid { grid-template-columns: 1fr; }
+      .stat-grid { margin-top: 18px; }
+      .section { padding: 52px 0; }
+      .form-shell { padding: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Penerimaan Peserta Didik Baru • Tahun Pelajaran 2027/2028 • Jenjang SD</div>
+  
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#beranda" aria-label="Ke beranda SPMB">
+        <!-- Ganti src dengan path file logo Anda (misal: logo.png) jika diunggah ke GitHub -->
+        <img id="header-logo" src="logo.png" onerror="this.onerror=null;this.src='https://placehold.co/120x120/075f4a/ffffff?text=IC';" alt="Logo resmi SDIT Insan Cendekia Bukit Kemuning" loading="lazy">
+        <span>
+          <strong>SDIT INSAN CENDEKIA<br>BUKIT KEMUNING</strong>
+          <small>SPMB 2027/2028</small>
+        </span>
+      </a>
+      <button id="menu-toggle" class="menu-button" type="button" aria-label="Buka menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+      <nav id="main-nav" class="nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#informasi">Informasi</a>
+        <a href="#persyaratan">Persyaratan</a>
+        <a href="#alur">Alur</a>
+        <a href="#pengumuman">Pengumuman</a>
+        <a href="#status">Cek Status</a>
+        <a href="#kontak">Kontak</a>
+        <a class="btn btn-primary" href="#pendaftaran">Daftar Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Penerimaan Peserta Didik Baru • SD</span>
+          <h1>Langkah awal menuju <span>masa depan gemilang.</span></h1>
+          <p>Selamat datang di Sistem Informasi SPMB Online SDIT Insan Cendekia Bukit Kemuning untuk Tahun Pelajaran 2027/2028. Temukan informasi pendaftaran dan isi data melalui Google Form resmi sekolah.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="#pendaftaran">DAFTAR SEKARANG <i data-lucide="arrow-right"></i></a>
+            <a class="btn btn-outline" href="#panduan" style="border-color:#ffffff91;color:#fff">PANDUAN PENDAFTARAN</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img id="hero-logo" src="logo.png" onerror="this.onerror=null;this.src='https://placehold.co/245x245/075f4a/ffffff?text=SDIT+IC';" alt="Logo resmi SDIT Insan Cendekia Bukit Kemuning" loading="lazy">
+          <div class="caption">SPMB 2027/2028</div>
+          <small>Sholih · Unggul · Cerdas · Inspiratif</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan Stat -->
+    <div class="wrap stat-grid" aria-label="Ringkasan data SPMB">
+      <div class="stat">
+        <strong>—</strong>
+        <span>Total pendaftar · data agregat belum tersedia</span>
+      </div>
+      <div class="stat">
+        <strong>—</strong>
+        <span>Terverifikasi · data agregat belum tersedia</span>
+      </div>
+      <div class="stat">
+        <strong>—</strong>
+        <span>Kuota tersedia · belum diumumkan</span>
+      </div>
+    </div>
+
+    <!-- Informasi -->
+    <section id="informasi" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Informasi terbaru</span>
+          <h2>Informasi SPMB 2027/2028</h2>
+          <p>Rincian gelombang, periode, kuota, dan program akan diumumkan melalui kanal resmi sekolah.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="iconbox"><i data-lucide="calendar-days"></i></div>
+            <h3>Periode pendaftaran</h3>
+            <p>19 Desember - 31 Mei 2027.</p>
+          </article>
+          <article class="card">
+            <div class="iconbox"><i data-lucide="layers-3"></i></div>
+            <h3>Gelombang</h3>
+            <p>Gelombang Pertama 19 Desember - 19 Februari 2027.</p>
+          </article>
+          <article class="card">
+            <div class="iconbox"><i data-lucide="bell"></i></div>
+            <h3>Pengumuman resmi</h3>
+            <p>Informasi resmi disampaikan melalui web SPMB, Grup Whatsapp, dan Panitia SPMB.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profil -->
+    <section id="profil" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Mengenal sekolah</span>
+          <h2>Tumbuh bersama nilai dan pengetahuan</h2>
+          <p>SDIT Insan Cendekia Bukit Kemuning berlokasi di Desa Sukamenanti, Kecamatan Bukit Kemuning, Kabupaten Lampung Utara.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="iconbox"><i data-lucide="book-open"></i></div>
+            <h3>Pembelajaran bermakna</h3>
+            <p>Ruang untuk mengembangkan rasa ingin tahu dan kebiasaan belajar anak.</p>
+          </article>
+          <article class="card">
+            <div class="iconbox"><i data-lucide="heart-handshake"></i></div>
+            <h3>Pendidikan karakter</h3>
+            <p>Identitas sekolah yang mengedepankan pribadi sholih, unggul, cerdas, dan inspiratif.</p>
+          </article>
+          <article class="card">
+            <div class="iconbox"><i data-lucide="map-pin"></i></div>
+            <h3>Lokasi mudah ditemukan</h3>
+            <p>Jl. Lintas Sumatera No.71, Desa Sukamenanti, Bukit Kemuning, Lampung Utara.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Persyaratan -->
+    <section id="persyaratan" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Persiapan</span>
+          <h2>Persyaratan pendaftaran</h2>
+          <p>Siapkan data identitas anak dan orang tua/wali sebelum mengisi formulir.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Data yang perlu disiapkan</h3>
+            <ul>
+              <li>Pas foto terbaru berwarna ukuran 3 x 4. (2 lembar)</li>
+              <li>Fotokopi Akta Kelahiran. (2 lembar)</li>
+              <li>Fotokopi Kartu Keluarga. (2 lembar)</li>
+              <li>Fotokopi KTP Orang Tua. (2 lembar)</li>
+              <li>Fotokopi Raport TK/Sertifikat TK</li>
+              <li>Nomor WhatsApp aktif untuk komunikasi dengan panitia.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Dokumen pendukung</h3>
+            <p>Dokumen yang telah disiapkan yakni, Kartu Keluarga, Akta Kelahiran, pas foto, KTP Orang Tua dan Raport TK/Sertifikat TK langsung diserahkan kepada panitia. Halaman publik ini tidak menerima unggahan dokumen pribadi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alur -->
+    <section id="alur" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Langkah mudah</span>
+          <h2>Alur pendaftaran</h2>
+        </div>
+        <div class="grid-3 steps">
+          <article class="card step">
+            <h3>Pelajari informasi</h3>
+            <p>Baca persyaratan dan pastikan data yang akan diisi benar.</p>
+          </article>
+          <article class="card step">
+            <h3>Isi formulir</h3>
+            <p>Buka Google Form resmi dan isi data. Nomor pendaftaran harus diterbitkan dan diperiksa unik oleh sistem pengelola.</p>
+          </article>
+          <article class="card step">
+            <h3>Hubungi panitia</h3>
+            <p>Konfirmasikan tahapan verifikasi berkas, jadwal, dan pengumuman melalui kanal resmi sekolah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pendaftaran / Google Form -->
+    <section id="pendaftaran" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Formulir online</span>
+          <h2>Formulir pendaftaran</h2>
+          <p>Data pendaftaran diisi melalui Google Form resmi sekolah, bukan dikirim melalui halaman ini. Pastikan tautan resmi tersedia sebelum melanjutkan.</p>
+        </div>
+        <div class="form-shell">
+          <div class="notice warning" style="margin-bottom:24px;">
+            <div class="preview-intro">
+              <i data-lucide="clipboard-list" aria-hidden="true"></i>
+              <div>
+                <strong>Sekilas isi formulir pendaftaran</strong>
+                <p>Siapkan informasi berikut sebelum membuka Google Form. Ini hanya ringkasan, bukan tempat mengisi atau mengunggah data.</p>
+              </div>
+            </div>
+            <div class="preview-grid" aria-label="Ringkasan data dan berkas pendaftaran">
+              <div class="preview-card">
+                <h3><i data-lucide="user-round" aria-hidden="true"></i> Data Calon Peserta Didik</h3>
+                <ul>
+                  <li>Nama lengkap &amp; NIK</li>
+                  <li>Tempat / tanggal lahir &amp; jenis kelamin</li>
+                  <li>Alamat &amp; asal sekolah</li>
+                </ul>
+              </div>
+              <div class="preview-card">
+                <h3><i data-lucide="users-round" aria-hidden="true"></i> Data Orang Tua / Wali</h3>
+                <ul>
+                  <li>Nama ayah &amp; ibu</li>
+                  <li>Pekerjaan &amp; nomor WhatsApp</li>
+                  <li>Alamat orang tua / wali</li>
+                </ul>
+              </div>
+              <div class="preview-card">
+                <h3><i data-lucide="list-checks" aria-hidden="true"></i> Data Administrasi</h3>
+                <ul>
+                  <li>Gelombang pendaftaran</li>
+                  <li>Sumber informasi SPMB</li>
+                </ul>
+              </div>
+              <div class="preview-card">
+                <h3><i data-lucide="files" aria-hidden="true"></i> Upload Berkas</h3>
+                <ul>
+                  <li>Kartu Keluarga (KK) &amp; akta kelahiran</li>
+                  <li>Pas foto &amp; dokumen pendukung</li>
+                </ul>
+              </div>
+            </div>
+            <p class="preview-footnote">Rincian dan ketentuan berkas mengikuti petunjuk pada Google Form resmi sekolah. Jangan mengirim data melalui preview ini.</p>
+          </div>
+          
+          <div class="form-actions">
+            <button id="open-google-form" type="button" class="btn btn-primary">
+              <i data-lucide="external-link"></i> Buka Formulir Google
+            </button>
+            <button id="copy-google-form" type="button" class="btn btn-outline">
+              <i data-lucide="copy"></i> Salin tautan
+            </button>
+            <span id="google-form-feedback" class="feedback" role="status"></span>
+          </div>
+          
+          <p class="muted" style="margin-top:18px; font-size:13px;">
+            Apabila tautan tidak dapat dibuka atau koneksi gagal, coba lagi nanti atau hubungi panitia melalui kanal resmi sekolah. Jangan mengirim data melalui tautan yang belum diverifikasi. Pastikan jaringan internet anda baik.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berkas -->
+    <section id="berkas" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Dokumen pendaftaran</span>
+          <h2>Siapkan berkas secara aman</h2>
+          <p>Siapkan KK, Akta Kelahiran, KTP Ayah, KTP Ibu, Pas Foto, Ijazah/SKL bila tersedia, serta dokumen pendukung. Serahkan kepada Tim/Panitia SPMB agar dapat diverifikasi. Google Form meminta login akun Google untuk autentikasi keamanan. Halaman ini tidak menerima unggahan file dalam bentuk apapun.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cek Status -->
+    <section id="status" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Status pendaftaran</span>
+          <h2>Cek status pendaftaran</h2>
+        </div>
+        <div class="notice warning">
+          Jangan membagikan nomor pendaftaran, kode verifikasi, dan WhatsApp kepada pihak lain.
+        </div>
+        <div class="form-shell" style="margin-top:18px;">
+          <form id="status-form">
+            <div class="fields">
+              <div class="field">
+                <label for="status-number">Nomor pendaftaran *</label>
+                <input id="status-number" required maxlength="50" autocomplete="off" placeholder="PPDB-…">
+              </div>
+              <div class="field">
+                <label for="status-wa">WhatsApp terdaftar atau kode verifikasi *</label>
+                <input id="status-wa" required maxlength="30" autocomplete="off">
+              </div>
+            </div>
+            <div class="form-actions" style="margin-top:18px;">
+              <button class="btn btn-primary" type="submit">Periksa status</button>
+              <span id="status-feedback" class="feedback" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengumuman -->
+    <section id="pengumuman" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Kabar PPDB</span>
+          <h2>Pengumuman</h2>
+        </div>
+        <div class="notice">
+          Ayah Bunda pendaftaran SPMB SDIT Insan Cendekia sudah dibuka, silahkan daftarkan segera ananda sholih dan sholihah sebelum kuota terpenuhi.
+        </div>
+      </div>
+    </section>
+
+    <!-- Panduan & FAQ -->
+    <section id="panduan" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Bantuan pendaftaran</span>
+          <h2>Panduan &amp; FAQ</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Panduan singkat</h3>
+            <ol style="font-size:13px; color:var(--muted); padding-left:20px; line-height:1.8;">
+              <li>Siapkan data anak dan orang tua/wali.</li>
+              <li>Buka Google Form resmi menggunakan tombol di halaman formulir setelah tersedia.</li>
+              <li>Isi kolom wajib dan persetujuan yang sesuai dengan dokumen persyaratan.</li>
+              <li>Simpan bukti respons dari Google Form jika tersedia; konfirmasi nomor pendaftaran kepada panitia.</li>
+              <li>Hubungi panitia untuk verifikasi dan langkah berikutnya.</li>
+            </ol>
+            <button id="print-guide" class="btn btn-outline" type="button" style="margin-top:10px;">
+              <i data-lucide="printer"></i> Cetak panduan
+            </button>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Apakah pengiriman formulir berarti diterima?</summary>
+              <p>Belum. Respons Google Form bukan keputusan penerimaan; verifikasi dan pengumuman resmi tetap dilakukan panitia.</p>
+            </details>
+            <details>
+              <summary>Bagaimana jika saya lupa nomor pendaftaran?</summary>
+              <p>Periksa bukti yang Anda cetak atau simpan. Jika tidak ada, hubungi sekolah melalui kontak resminya.</p>
+            </details>
+            <details>
+              <summary>Bagaimana menyerahkan dokumen?</summary>
+              <p>Hubungi panitia untuk mengetahui prosedur penyerahan dokumen yang aman. Jangan membagikannya melalui tautan publik.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Temukan kami</span>
+          <h2>Kontak &amp; lokasi sekolah</h2>
+          <p>Jl. Lintas Sumatera No.71, Desa Sukamenanti, Kec. Bukit Kemuning, Kab. Lampung Utara, Lampung 34556.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="iconbox"><i data-lucide="message-circle"></i></div>
+            <h3>Kontak panitia</h3>
+            <div class="contact-list">
+              <article class="contact-person">
+                <span class="wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 2a14 14 0 0 0-12 21.2L2 30l7-2a14 14 0 1 0 7-26Zm0 25.4a11.4 11.4 0 0 1-5.8-1.6l-.4-.2-4.1 1.1 1.1-4-.3-.4A11.4 11.4 0 1 1 16 27.4Zm6.3-8.5c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2s-.8 1.1-1 1.3c-.2.2-.4.2-.7.1a9.2 9.2 0 0 1-4.5-4c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.1 1.4 3.3a12.6 12.6 0 0 0 4.8 4.9 4.9 4.9 0 0 0 4.8.3c.6-.3 1.9-1 2.2-1.9.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.6-.5Z"/></svg>
+                </span>
+                <div class="contact-info">
+                  <h4>Ustdzah Devi Hermawati, S.I.Kom</h4>
+                  <span>087812446464</span>
+                </div>
+                <a class="contact-action" href="https://wa.me/6287812446464?text=Assalamu%E2%80%99alaikum%2C%20saya%20ingin%20bertanya%20tentang%20PPDB%20SDIT%20Insan%20Cendekia." target="_blank" rel="noopener noreferrer">
+                  Chat WhatsApp <i data-lucide="arrow-up-right"></i>
+                </a>
+              </article>
+              
+              <article class="contact-person">
+                <span class="wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 2a14 14 0 0 0-12 21.2L2 30l7-2a14 14 0 1 0 7-26Zm0 25.4a11.4 11.4 0 0 1-5.8-1.6l-.4-.2-4.1 1.1 1.1-4-.3-.4A11.4 11.4 0 1 1 16 27.4Zm6.3-8.5c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2s-.8 1.1-1 1.3c-.2.2-.4.2-.7.1a9.2 9.2 0 0 1-4.5-4c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.1 1.4 3.3a12.6 12.6 0 0 0 4.8 4.9 4.9 4.9 0 0 0 4.8.3c.6-.3 1.9-1 2.2-1.9.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.6-.5Z"/></svg>
+                </span>
+                <div class="contact-info">
+                  <h4>Ustdzah Nurhayati, S.Pd., Gr</h4>
+                  <span>081274657334</span>
+                </div>
+                <a class="contact-action" href="https://wa.me/6281274657334?text=Assalamu%E2%80%99alaikum%2C%20saya%20ingin%20bertanya%20tentang%20PPDB%20SDIT%20Insan%20Cendekia." target="_blank" rel="noopener noreferrer">
+                  Chat WhatsApp <i data-lucide="arrow-up-right"></i>
+                </a>
+              </article>
+              
+              <article class="contact-person">
+                <span class="wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 2a14 14 0 0 0-12 21.2L2 30l7-2a14 14 0 1 0 7-26Zm0 25.4a11.4 11.4 0 0 1-5.8-1.6l-.4-.2-4.1 1.1 1.1-4-.3-.4A11.4 11.4 0 1 1 16 27.4Zm6.3-8.5c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2s-.8 1.1-1 1.3c-.2.2-.4.2-.7.1a9.2 9.2 0 0 1-4.5-4c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.1 1.4 3.3a12.6 12.6 0 0 0 4.8 4.9 4.9 4.9 0 0 0 4.8.3c.6-.3 1.9-1 2.2-1.9.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.6-.5Z"/></svg>
+                </span>
+                <div class="contact-info">
+                  <h4>Ustdzah Nila Eliza, A.Ma</h4>
+                  <span>082269115716</span>
+                </div>
+                <a class="contact-action" href="https://wa.me/6282269115716?text=Assalamu%E2%80%99alaikum%2C%20saya%20ingin%20bertanya%20tentang%20PPDB%20SDIT%20Insan%20Cendekia." target="_blank" rel="noopener noreferrer">
+                  Chat WhatsApp <i data-lucide="arrow-up-right"></i>
+                </a>
+              </article>
+            </div>
+          </div>
+          
+          <div class="card">
+            <div class="iconbox"><i data-lucide="map-pin"></i></div>
+            <h3>Petunjuk arah</h3>
+            <p>Buka pencarian lokasi sekolah di Google Maps. Pastikan titik tujuan sebelum berangkat.</p>
+            <a class="btn btn-outline" href="https://maps.app.goo.gl/eury1qwvyiHQM6Hu8?g_st=awb" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="navigation"></i> LIHAT LOKASI &amp; PETUNJUK ARAH
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <strong>SDIT INSAN CENDEKIA BUKIT KEMUNING</strong>
+          <p>Sholih · Unggul · Cerdas · Inspiratif</p>
+          <p>Jl. Lintas Sumatera No.71, Desa Sukamenanti, Kec. Bukit Kemuning, Kab. Lampung Utara, Lampung 34556.</p>
+        </div>
+        <div class="link-list">
+          <strong>Jelajahi</strong>
+          <a href="#pendaftaran">Formulir Pendaftaran</a>
+          <a href="#persyaratan">Persyaratan</a>
+          <a href="#panduan">Panduan &amp; FAQ</a>
+          <a href="#kontak">Lokasi Sekolah</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2027/2028 SDIT Insan Cendekia Bukit Kemuning. Informasi resmi mengikuti pengumuman sekolah.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Inisialisasi ikon Lucide
+    if (window.lucide) lucide.createIcons();
+
+    // Konfigurasi URL Google Form Resmi
+    const OFFICIAL_GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScbx_piHW0Mb1KSO1yuGr3SZQNu5s3SZbeX9RGO5d3L5UWJkQ/viewform';
+
+    // Tombol Buka Formulir
+    document.getElementById('open-google-form').addEventListener('click', () => {
+      const w = window.open(OFFICIAL_GOOGLE_FORM_URL, '_blank', 'noopener,noreferrer');
+      document.getElementById('google-form-feedback').textContent = w
+        ? 'Formulir dibuka di tab baru.'
+        : 'Tab tidak dapat dibuka. Izinkan pop-up browser Anda atau gunakan tombol Salin tautan.';
+    });
+
+    // Tombol Salin Tautan
+    document.getElementById('copy-google-form').addEventListener('click', () => {
+      const temp = document.createElement('textarea');
+      temp.value = OFFICIAL_GOOGLE_FORM_URL;
+      document.body.appendChild(temp);
+      temp.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(temp);
+      document.getElementById('google-form-feedback').textContent = ok
+        ? 'Tautan berhasil disalin!'
+        : 'Gagal menyalin tautan. Silakan salin manual dari tombol Buka Formulir.';
+    });
+
+    // Menu Toggle Mobile
+    const menuButton = document.getElementById('menu-toggle');
+    const nav = document.getElementById('main-nav');
+    menuButton.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Cetak Panduan
+    document.getElementById('print-guide').addEventListener('click', () => {
+      window.print();
+    });
+
+    // Simulasi Cek Status (karena GitHub Pages adalah hosting statis tanpa backend /api)
+    document.getElementById('status-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const feedback = document.getElementById('status-feedback');
+      feedback.style.color = '#9a3430';
+      feedback.textContent = 'Pengecekan status otomatis belum tersambung ke server. Silakan hubungi panitia via WhatsApp untuk memeriksa status pendaftaran Anda.';
+    });
+  </script>
+</body>
+</html>
